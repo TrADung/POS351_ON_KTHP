@@ -182,12 +182,20 @@ body {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.78);
 }
 
+.topic-card-desc {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+}
+
+#essay-list h2,
+#essay-list h3,
+#essay-list h4,
 #essay-list p,
-#essay-list li {
+#essay-list li,
+#quiz-q-text,
+#quiz-explanation-text,
+#short-q-text,
+#short-model-answer {
   text-align: justify;
   text-justify: inter-word;
 }
 
-.topic-card-desc {
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
-}
